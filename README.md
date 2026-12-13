@@ -1,2 +1,2 @@
-# istibaqi-platform.
+# istibaqi-platform
 منصة إستباقي للإتصال الإستباقي و إدارة الأزمات 
