@@ -1,0 +1,17 @@
+{
+      "Dashboard": {
+          "title": "استباقي",
+              "subtitle": "لوحة التحكم",
+                  "stats_total": "إجمالي الإشارات المرصودة",
+                      "stats_critical": "أزمات حرجة (خطر عالي)",
+                          "stats_pending": "قيد المعالجة",
+                              "table_title": "أحدث الإشارات (الإنذار المبكر)",
+                                  "col_signal": "الإشارة",
+                                      "col_source": "المصدر",
+                                          "col_risk": "مستوى الخطر",
+                                              "risk_high": "حرج",
+                                                  "risk_medium": "متوسط",
+                                                      "risk_low": "منخفض"
+                                                        }
+                                                        }
+}

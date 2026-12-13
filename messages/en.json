@@ -1,0 +1,18 @@
+{
+      "Dashboard": {
+          "title": "Istibaqi",
+              "subtitle": "Dashboard",
+                  "stats_total": "Total Signals Detected",
+                      "stats_critical": "Critical Crises (High Risk)",
+                          "stats_pending": "In Progress",
+                              "table_title": "Latest Signals (Early Warning)",
+                                  "col_signal": "Signal",
+                                      "col_source": "Source",
+                                          "col_risk": "Risk Level",
+                                              "risk_high": "High",
+                                                  "risk_medium": "Medium",
+                                                      "risk_low": "Low"
+                                                        }
+                                                        }
+                                                        
+}
